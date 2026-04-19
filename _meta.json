@@ -1,0 +1,11 @@
+{
+  "name": "source-code-learner",
+  "version": "0.1.0",
+  "author": "OpenClaw",
+  "created": "2026-04-19",
+  "description": "源码自主学习 Skill - 让 AI 自主阅读、理解和沉淀源码知识",
+  "tags": ["source-code", "learning", "autoresearch", "self-learning"],
+  "scripts": ["analyze_structure.py"],
+  "references": ["design-patterns.md"],
+  "assets": ["module-template.md"]
+}
