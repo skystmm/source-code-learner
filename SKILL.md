@@ -374,20 +374,42 @@ class EngineFactory:
 
 ### 知识沉淀位置
 
-所有笔记保存到：
+笔记保存路径可配置，支持以下方式：
+
+#### 方式一：默认路径
 ```
 document/build_base/[project-name]/
 ├── overview.md              # 项目概览
 ├── modules/                 # 核心模块笔记
 │   ├── engine.md
-│   ├── processor.md
 │   └── ...
 ├── patterns/                # 设计模式笔记
 │   ├── factory.md
-│   ├── strategy.md
 │   └── ...
 └── architecture.md          # 架构分析
 ```
+
+#### 方式二：用户指定路径
+```
+用户: 帮我学习 ~/project/src，笔记保存到 ~/notes/my-project/
+```
+
+#### 方式三：环境变量配置
+创建 `~/.openclaw/skills/source-code-learner/config.json`：
+```json
+{
+  "output_path": "~/notes/source-code",
+  "default_depth": "standard"
+}
+```
+
+#### 方式四：Obsidian vault 集成
+```
+用户: 帮我学习源码，笔记保存到我的 Obsidian vault
+路径: ~/obsidian-vault/00-raw/source-code/
+```
+
+**路径选择优先级**：用户指定 > config.json > 默认路径
 
 ---
 

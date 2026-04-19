@@ -1,0 +1,7 @@
+{
+  "output_path": "document/build_base",
+  "default_depth": "standard",
+  "max_file_size_kb": 100,
+  "skip_dirs": ["tests", "test", "__tests__", "node_modules", ".git"],
+  "priority_dirs": ["src", "core", "lib", "main", "engine", "services"]
+}
